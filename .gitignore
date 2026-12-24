@@ -1,0 +1,10 @@
+node_modules/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+notes.xml
+used_quotes.txt
+auto_notes.txt

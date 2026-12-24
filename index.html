@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sticky Note</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="note-wrapper" class="note-wrapper">
+    <canvas id="paper-canvas" class="paper-canvas"></canvas>
+
+    <div class="note-content">
+      <div class="drag-strip">
+        <div class="toolbar">
+          <div class="left-actions">
+            <button id="btn-new" class="icon-btn" title="New Note" aria-label="New Note">+</button>
+            <button id="btn-undo" class="icon-btn" title="Undo" aria-label="Undo">↶</button>
+            <button id="btn-redo" class="icon-btn" title="Redo" aria-label="Redo">↷</button>
+          </div>
+
+          <div class="color-picker" aria-label="Paper Color">
+            <button class="color-dot" data-color="yellow" title="Warm Yellow"></button>
+            <button class="color-dot" data-color="pink" title="Soft Pink"></button>
+            <button class="color-dot" data-color="blue" title="Pastel Blue"></button>
+            <button class="color-dot" data-color="mint" title="Pastel Green"></button>
+            <button class="color-dot" data-color="lavender" title="Lavender"></button>
+            <button class="color-dot" data-color="peach" title="Peach"></button>
+          </div>
+
+          <div class="right-actions">
+            <button id="btn-rot-left" class="icon-btn" title="Rotate Left" aria-label="Rotate Left">↺</button>
+            <button id="btn-rot-right" class="icon-btn" title="Rotate Right" aria-label="Rotate Right">↻</button>
+            <button id="btn-delete" class="icon-btn close-btn" title="Close Note" aria-label="Close Note">×</button>
+          </div>
+        </div>
+      </div>
+
+      <textarea
+        id="editor"
+        class="editor"
+        placeholder="Write a note..."
+        spellcheck="false"
+      ></textarea>
+    </div>
+  </div>
+
+  <script src="paperRenderer.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
