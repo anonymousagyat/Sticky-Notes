@@ -38,7 +38,12 @@
 
 ## 🚀 Quick Start
 
-> [!NOTE]
+<p align="left">
+  <a href="https://github.com/anonymousagyat/Sticky-Notes/releases/latest/download/StickyNotesNative.exe">
+    <img src="https://img.shields.io/badge/Download-StickyNotesNative.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download StickyNotesNative.exe" />
+  </a>
+</p>
+
 > **Ready-to-run Windows app — no installation or setup required!**
 >
 > 1. **[Download `StickyNotesNative.exe` from Releases](https://github.com/anonymousagyat/Sticky-Notes/releases/latest/download/StickyNotesNative.exe)** (or open `native\StickyNotesNative.exe`).
