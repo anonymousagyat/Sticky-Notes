@@ -38,21 +38,9 @@
 
 ## 🚀 Quick Start
 
-### Option 1: Native Windows Widget (Recommended)
-
-1. Run the prebuilt `native\StickyNotesNative.exe`, **or** compile it yourself with:
-   ```bat
-   native\build.bat
-   ```
-2. Find the Sticky Notes icon in your **Windows System Tray (Hidden Icons)**.
-3. Right-click the tray icon to create a **New Sticky Note** or enter **Edit** mode.
-
-### Option 2: Electron Prototype (Root Folder)
-
-```bash
-npm install
-npm start
-```
+1. Download or open **`native\StickyNotesNative.exe`**.
+2. Double-click to run — it launches straight onto your desktop with no installation required.
+3. Find the Sticky Notes icon in your **Windows System Tray (Hidden Icons)** to create a **New Sticky Note** or enter **Edit** mode.
 
 ---
 
@@ -78,9 +66,8 @@ npm start
 Sticky Notes/
 ├── native/
 │   ├── StickyNotesNative.cs   # Native C# Win32/WPF desktop widget
-│   ├── StickyNotesNative.exe  # Prebuilt Windows executable
-│   ├── app.ico                # Multi-size application & tray icon
-│   └── build.bat              # One-click build script (uses built-in csc.exe)
+│   ├── StickyNotesNative.exe  # Ready-to-run Windows executable
+│   └── app.ico                # Multi-size application & tray icon
 ├── index.html                 # Electron prototype UI
 ├── main.js                    # Electron main process
 ├── paperRenderer.js           # Procedural HTML5 Canvas paper renderer
