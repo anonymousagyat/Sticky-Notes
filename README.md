@@ -38,9 +38,12 @@
 
 ## 🚀 Quick Start
 
-1. Download or open **`native\StickyNotesNative.exe`**.
-2. Double-click to run — it launches straight onto your desktop with no installation required.
-3. Find the Sticky Notes icon in your **Windows System Tray (Hidden Icons)** to create a **New Sticky Note** or enter **Edit** mode.
+> [!IMPORTANT]
+> **Ready-to-run Windows app — no installation or setup required!**
+>
+> 1. **[Download `StickyNotesNative.exe` from Releases](https://github.com/anonymousagyat/Sticky-Notes/releases/latest/download/StickyNotesNative.exe)** (or open `native\StickyNotesNative.exe`).
+> 2. **Double-click to run** — it launches straight onto your desktop.
+> 3. Find the **Sticky Notes icon** in your **Windows System Tray (Hidden Icons)** to create a **New Sticky Note** or enter **Edit** mode.
 
 ---
 
