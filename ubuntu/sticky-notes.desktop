@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Sticky Notes
+Comment=Realistic paper-textured desktop sticky notes
+Exec=python3 "@APP_DIR@/sticky_notes.py"
+Icon=@APP_DIR@/icon.png
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform Windows" />
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Ubuntu-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform Windows and Ubuntu" />
   <img src="https://img.shields.io/badge/Native-C%23%20%2F%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# WPF" />
   <img src="https://img.shields.io/badge/Prototype-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License MIT" />
@@ -50,6 +50,16 @@
 > 2. **Double-click to run** — it launches straight onto your desktop.
 > 3. Find the **Sticky Notes icon** in your **Windows System Tray (Hidden Icons)** to create a **New Sticky Note** or enter **Edit** mode.
 
+### Ubuntu / Linux
+
+```bash
+chmod +x ubuntu/install.sh
+./ubuntu/install.sh
+python3 ubuntu/sticky_notes.py &
+```
+
+The Ubuntu port uses native **GTK 3 + Cairo** with the same procedural paper texture, curved peeled corner, rotation, auto-fit handwriting, and 15-minute **Auto Notes** rotation (config saved in `~/.config/sticky-notes-native/`). It also installs a desktop menu entry and login autostart.
+
 ---
 
 ## ⌨️ Controls & Shortcuts
@@ -76,6 +86,11 @@ Sticky Notes/
 │   ├── StickyNotesNative.cs   # Native C# Win32/WPF desktop widget
 │   ├── StickyNotesNative.exe  # Ready-to-run Windows executable
 │   └── app.ico                # Multi-size application & tray icon
+├── ubuntu/
+│   ├── sticky_notes.py        # Native Ubuntu GTK 3 + Cairo desktop widget
+│   ├── install.sh             # Dependency & autostart installer for Ubuntu
+│   ├── sticky-notes.desktop   # Desktop menu & autostart entry
+│   └── icon.png               # Application & tray icon
 ├── index.html                 # Electron prototype UI
 ├── main.js                    # Electron main process
 ├── paperRenderer.js           # Procedural HTML5 Canvas paper renderer
